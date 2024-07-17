@@ -30,30 +30,106 @@
 }
 ```
 
-- 특정 구단 
 
-- 특정 구단 홈 경기장의 좌석별 요금
+### 특정 구단 
+- url : /teams
+- method : GET
+- success_res
+```java
+```
 
-- 특정 구단 홈 경기장의 좌석 목록
+
+### 특정 구단 홈 경기장의 좌석별 요금
+- url : /stadium/{stadiumId}/seats-price
+- method : GET
+- success_res
+```java
+{
+    "code": 0,
+    "message": null,
+    "body": {
+        "seats": [
+            {
+                "id": 1201,
+                "level": "NORMAL",
+                "price": 9000
+            },
+            {
+                "id": 1495,
+                "level": "EXCITING",
+                "price": 19000
+            }
+        ]
+    }
+}
+```
 
 
-## 좌석 선택
+### 특정 구단 홈 경기장의 좌석 목록
+- url : /stadium/{stadiumId}/seats-location
+- method : GET
+- success_res
+```java
+{
+    "code": 0,
+    "message": null,
+    "body": {
+        "seats": [
+            {
+                "id": 1201,
+                "seatX": 10.0,
+                "seatY": 0.0,
+                "seatZ": 0.0,
+                "level": "NORMAL"
+            },
+            {
+                "id": 1202,
+                "seatX": 9.980267284282716,
+                "seatY": 0.6279051952931337,
+                "seatZ": 0.0,
+                "level": "VIP"
+            }
+        ]
+    }
+}
+```
+
+
+### 좌석 선택
 - 경기 정보
+- url : /teams
+- method : GET
+- success_res
+```java
+```
 
-- 좌석정보(등급별)
 
-- 좌석정보(블록별)
+### 좌석정보(등급별)
+- url : /teams
+- method : GET
+- success_res
+```java
+```
+
+
+### 좌석정보(블록별)
+- url : /teams
+- method : GET
+- success_res
+```java
+```
+
 
 - 좌석정보(예약가능한 좌석 위치)
 
 - 예약
 
-## 권종/매수 선택
+# 권종/매수 선택
 - 인증 동의
 
 - 티켓 종류 리스트
 
-## 배송선택 및 예매
+# 배송선택 및 예매
 - 주문자 정보
 
 - 예매자 확인 약관
